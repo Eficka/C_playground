@@ -3,3 +3,6 @@ build: clean
 
 clean:
 	rm -f main
+
+run: build
+	./main
